@@ -1,0 +1,71 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyOg8K6GfzFME6v4MDXiAc2O",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/poovarasan-san/ITA0615---MACHINE-LEARNING/blob/main/FIND-S%20algorithm\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "leiNPAlN_NFj",
+        "outputId": "b69bfa86-76d5-4646-86e1-882d99753bd3"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "--- Training Data Samples ---\n",
+            "    Genre Language Duration   Actor Enjoy\n",
+            "0  Action  English     Long  Famous   Yes\n",
+            "1  Action  English    Short  Famous   Yes\n",
+            "2  Comedy    Tamil    Short     New    No\n",
+            "3  Action  English     Long     New   Yes\n",
+            "4   Drama    Tamil     Long  Famous    No\n",
+            "5  Action    Hindi    Short  Famous   Yes\n",
+            "\n",
+            "-----------------------------\n",
+            "\n",
+            "Initial specific hypothesis (h0): ['Action', 'English', 'Long', 'Famous']\n",
+            "\n",
+            "Instance 1 (Positive) -> h1: ['Action', 'English', 'Long', 'Famous']\n",
+            "Instance 2 (Positive) -> h2: ['Action', 'English', '?', 'Famous']\n",
+            "Instance 3 (Negative) -> Ignored\n",
+            "Instance 4 (Positive) -> h3: ['Action', 'English', '?', '?']\n",
+            "Instance 5 (Negative) -> Ignored\n",
+            "Instance 6 (Positive) -> h4: ['Action', '?', '?', '?']\n",
+            "\n",
+            "Final Most Specific Hypothesis: ['Action', '?', '?', '?']\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
